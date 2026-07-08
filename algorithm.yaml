@@ -1,6 +1,6 @@
 name: "Hello 算法"
 description: "一个用于验证 Phase 2 Git 同步和 Docker 沙箱测试的最小算法"
-version: "1.0.0"
+version: "1.0.1"
 author: "GrayGhost"
 category: "demo"
 tags: ["hello", "phase2", "test"]
