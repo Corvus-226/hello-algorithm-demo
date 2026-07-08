@@ -1,0 +1,43 @@
+name: "Hello 算法"
+description: "一个用于验证 Phase 2 Git 同步和 Docker 沙箱测试的最小算法"
+version: "1.0.0"
+author: "GrayGhost"
+category: "demo"
+tags: ["hello", "phase2", "test"]
+
+entry:
+  module: "hello_algo"
+  function: "say_hello"
+
+default_config:
+  name: "Phase2"
+  times: 2
+
+input_schema:
+  type: object
+  properties:
+    name:
+      type: string
+      description: "要问候的名字"
+      default: "Phase2"
+    times:
+      type: integer
+      description: "重复次数"
+      default: 2
+      minimum: 1
+      maximum: 5
+  required: ["name"]
+
+output_schema:
+  type: object
+  properties:
+    message:
+      type: string
+    length:
+      type: integer
+    times:
+      type: integer
+  required: ["message", "length", "times"]
+
+timeout_seconds: 10
+memory_limit_mb: 128
